@@ -1,0 +1,158 @@
+[
+  {
+    "id": "TC-01",
+    "title": "Clean data",
+    "user": "U0002",
+    "start": "2026-08-26",
+    "end": "2026-09-08",
+    "sync": [],
+    "expectedTotal": 7155,
+    "expectedDuplicates": [],
+    "expectedBlocked": false,
+    "transactions": [
+      {
+        "id": "E00027",
+        "date": "2026-08-26",
+        "imported": "2026-08-26",
+        "merchant": "Metro ticket",
+        "category": "Transport",
+        "cents": 1117
+      },
+      {
+        "id": "E00028",
+        "date": "2026-08-28",
+        "imported": "2026-08-28",
+        "merchant": "Bolt",
+        "category": "Transport",
+        "cents": 3420
+      },
+      {
+        "id": "E00029",
+        "date": "2026-09-01",
+        "imported": "2026-09-01",
+        "merchant": "Mall Shop",
+        "category": "Shopping",
+        "cents": 2618
+      }
+    ]
+  },
+  {
+    "id": "TC-02",
+    "title": "Possible duplicate",
+    "user": "U0016",
+    "start": "2026-08-25",
+    "end": "2026-09-07",
+    "sync": [],
+    "expectedTotal": 17033,
+    "expectedDuplicates": [
+      "E00226"
+    ],
+    "expectedBlocked": true,
+    "transactions": [
+      {
+        "id": "E00219",
+        "date": "2026-08-25",
+        "imported": "2026-08-25",
+        "merchant": "Shell",
+        "category": "Transport",
+        "cents": 451
+      },
+      {
+        "id": "E00220",
+        "date": "2026-08-26",
+        "imported": "2026-08-26",
+        "merchant": "Zalando",
+        "category": "Shopping",
+        "cents": 3728
+      },
+      {
+        "id": "E00221",
+        "date": "2026-08-27",
+        "imported": "2026-08-27",
+        "merchant": "Lidl",
+        "category": "Groceries",
+        "cents": 3097
+      },
+      {
+        "id": "E00222",
+        "date": "2026-09-01",
+        "imported": "2026-09-01",
+        "merchant": "Rewe",
+        "category": "Groceries",
+        "cents": 3500
+      },
+      {
+        "id": "E00223",
+        "date": "2026-09-03",
+        "imported": "2026-09-03",
+        "merchant": "IKEA",
+        "category": "Shopping",
+        "cents": 1110
+      },
+      {
+        "id": "E00224",
+        "date": "2026-09-05",
+        "imported": "2026-09-05",
+        "merchant": "Shell",
+        "category": "Transport",
+        "cents": 2207
+      },
+      {
+        "id": "E00225",
+        "date": "2026-09-07",
+        "imported": "2026-09-07",
+        "merchant": "Cinema City",
+        "category": "Entertainment",
+        "cents": 1470
+      },
+      {
+        "id": "E00226",
+        "date": "2026-09-07",
+        "imported": "2026-09-07",
+        "merchant": "Cinema City",
+        "category": "Entertainment",
+        "cents": 1470
+      }
+    ]
+  },
+  {
+    "id": "TC-03",
+    "title": "Incomplete sync",
+    "user": "U0001",
+    "start": "2026-08-18",
+    "end": "2026-08-31",
+    "sync": [
+      "E00009",
+      "E00012"
+    ],
+    "expectedTotal": 18728,
+    "expectedDuplicates": [],
+    "expectedBlocked": true,
+    "transactions": [
+      {
+        "id": "E00006",
+        "date": "2026-08-18",
+        "imported": "2026-08-18",
+        "merchant": "Bistro Olive",
+        "category": "Dining",
+        "cents": 2140
+      },
+      {
+        "id": "E00007",
+        "date": "2026-08-23",
+        "imported": "2026-08-31",
+        "merchant": "IKEA",
+        "category": "Shopping",
+        "cents": 10564
+      },
+      {
+        "id": "E00008",
+        "date": "2026-08-23",
+        "imported": "2026-08-31",
+        "merchant": "Rewe",
+        "category": "Groceries",
+        "cents": 6024
+      }
+    ]
+  }
+]
