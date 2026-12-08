@@ -1,0 +1,16 @@
+# Exclude generated files
+*.html linguist-generated=true
+*.htm linguist-generated=true
+
+# Exclude build artifacts
+.gradle/** linguist-generated=true
+.idea/** linguist-generated=true
+**/build/** linguist-generated=true
+
+# Exclude utility scripts from language statistics
+*.ps1 linguist-detectable=false
+
+# Detect primary programming languages
+*.kt linguist-detectable=true
+*.kts linguist-detectable=true
+*.py linguist-detectable=true
